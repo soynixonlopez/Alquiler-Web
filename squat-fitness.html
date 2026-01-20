@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squat Fitness Center - EventRent Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navegación -->
+    <nav class="fixed w-full top-0 z-50 nav-glass backdrop-blur-md bg-white/90 border-b border-gray-200/50 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-xl flex items-center justify-center shadow-lg">
+                            <i class="fas fa-calendar-star text-white text-xl"></i>
+                        </div>
+                        <span class="text-3xl font-extrabold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">EventRent Pro</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-10">
+                        <a href="index.html#inicio" class="nav-link text-gray-800 hover:text-indigo-600 font-medium text-base transition-all duration-300">Inicio</a>
+                        <a href="index.html#servicios" class="nav-link text-gray-800 hover:text-indigo-600 font-medium text-base transition-all duration-300">Servicios</a>
+                        <a href="index.html#marcas" class="nav-link text-gray-800 hover:text-indigo-600 font-medium text-base transition-all duration-300">Marcas</a>
+                        <a href="index.html#contacto" class="nav-link text-gray-800 hover:text-indigo-600 font-medium text-base transition-all duration-300">Contacto</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-indigo-600 transition">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-gray-200/50">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html#inicio" class="block px-3 py-2 text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition">Inicio</a>
+                <a href="index.html#servicios" class="block px-3 py-2 text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition">Servicios</a>
+                <a href="index.html#marcas" class="block px-3 py-2 text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition">Marcas</a>
+                <a href="index.html#contacto" class="block px-3 py-2 text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 min-h-[90vh] flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center bg-fixed parallax-bg" style="background-image: url('https://images.pexels.com/photos/4162499/pexels-photo-4162499.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-red-900/85 via-orange-900/80 to-yellow-900/85 z-10"></div>
+        <div class="absolute inset-0 bg-pattern opacity-10 z-10"></div>
+        <div class="relative z-20 text-center text-white px-4 max-w-5xl mx-auto">
+            <div class="mb-6 inline-block">
+                <span class="px-6 py-2 bg-white/20 backdrop-blur-md rounded-full text-sm font-semibold text-white border border-white/30">
+                    <i class="fas fa-dumbbell mr-2"></i>Fitness Profesional
+                </span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-extrabold mb-6 animate-fade-in leading-tight">
+                <span class="bg-gradient-to-r from-white via-red-100 to-orange-100 bg-clip-text text-transparent">
+                    Squat Fitness Center
+                </span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 text-gray-100 max-w-3xl mx-auto font-light leading-relaxed">
+                Equipamiento profesional de fitness para eventos deportivos y actividades físicas
+            </p>
+            <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20Squat%20Fitness%20Center" 
+               target="_blank"
+               class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-xl text-lg font-bold transition-all duration-300 transform hover:scale-110 shadow-2xl">
+                <i class="fab fa-whatsapp text-2xl mr-3"></i>
+                Consultar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre la Marca -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Sobre Squat Fitness Center</h2>
+                    <p class="text-lg text-gray-600 mb-4">
+                        <strong>Squat Fitness Center</strong> es tu proveedor de confianza para equipamiento deportivo y de fitness de alta calidad. Nos especializamos en alquilar equipo profesional para eventos deportivos, competencias, entrenamientos grupales y actividades fitness al aire libre.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Nuestro catálogo incluye mancuernas, barras, pesas, máquinas de ejercicio, colchonetas, steps, bandas de resistencia y mucho más. Todos nuestros equipos están en excelente estado, son seguros y cumplen con los más altos estándares de calidad.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        Ya sea para un evento corporativo con actividades fitness, una competencia deportiva o un entrenamiento especializado, ofrecemos soluciones completas con entrega, instalación y recogida. Nuestro equipo de expertos te ayudará a seleccionar el equipamiento adecuado para tu evento.
+                    </p>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.pexels.com/photos/4162426/pexels-photo-4162426.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipamiento fitness" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="py-20 bg-gradient-to-b from-gray-100 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Nuestro Equipamiento</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Amplia variedad de equipos profesionales para todas tus necesidades fitness
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 bg-white">
+                    <div class="text-red-600 mb-4">
+                        <i class="fas fa-dumbbell text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Pesas y Mancuernas</h3>
+                    <p class="text-gray-600">
+                        Pesas libres, mancuernas ajustables, barras olímpicas y discos en diversos pesos para entrenamiento completo.
+                    </p>
+                </div>
+                <div class="service-card p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 bg-white">
+                    <div class="text-red-600 mb-4">
+                        <i class="fas fa-dumbbell text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Máquinas de Ejercicio</h3>
+                    <p class="text-gray-600">
+                        Máquinas de cardio, equipos de musculación, bicicletas estáticas y máquinas multifuncionales profesionales.
+                    </p>
+                </div>
+                <div class="service-card p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 bg-white">
+                    <div class="text-red-600 mb-4">
+                        <i class="fas fa-running text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Accesorios y Complementos</h3>
+                    <p class="text-gray-600">
+                        Colchonetas, bandas de resistencia, kettlebells, pelotas medicinales, steps y accesorios para entrenamiento funcional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Galería de Equipamiento</h2>
+                <p class="text-xl text-gray-600">Equipos de primera calidad para tu evento</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <img src="https://images.pexels.com/photos/4162419/pexels-photo-4162419.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gimnasio profesional" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <img src="https://images.pexels.com/photos/4162499/pexels-photo-4162499.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Entrenamiento" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <img src="https://images.pexels.com/photos/4162422/pexels-photo-4162422.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Equipamiento fitness" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">¿Por Qué Elegirnos?</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-check-circle text-red-600 text-2xl mr-4"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Equipamiento de Primera Calidad</h3>
+                                <p class="text-gray-600">Trabajamos solo con las mejores marcas y mantenemos todo nuestro equipamiento en óptimas condiciones.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-check-circle text-red-600 text-2xl mr-4"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Servicio Completo</h3>
+                                <p class="text-gray-600">Incluimos entrega, instalación, recogida y soporte técnico durante todo el evento.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-check-circle text-red-600 text-2xl mr-4"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Asesoramiento Profesional</h3>
+                                <p class="text-gray-600">Nuestro equipo te ayuda a seleccionar el equipamiento ideal según las necesidades de tu evento.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.pexels.com/photos/4162424/pexels-photo-4162424.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gimnasio equipado" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-gradient-to-r from-red-600 to-orange-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">¿Listo para tu Evento Deportivo?</h2>
+            <p class="text-xl text-red-100 mb-8">
+                Contáctanos y recibe una cotización personalizada para el equipamiento de tu evento
+            </p>
+            <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20Squat%20Fitness%20Center" 
+               target="_blank"
+               class="inline-block bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg text-lg font-semibold transition transform hover:scale-105 shadow-2xl">
+                <i class="fab fa-whatsapp mr-2"></i> Consultar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">EventRent Pro</h3>
+                    <p class="text-gray-400">Squat Fitness Center - Equipamiento profesional para eventos deportivos.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Enlaces</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="alquiler-mobiliario.html" class="hover:text-white transition">Alquiler Mobiliario</a></li>
+                        <li><a href="markwich-agency.html" class="hover:text-white transition">MarkWich Agency</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                    <p class="text-gray-400">+1 (234) 567-8900</p>
+                    <p class="text-gray-400">fitness@eventrentpro.com</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 EventRent Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón WhatsApp Flotante -->
+    <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20Squat%20Fitness%20Center" 
+       target="_blank" 
+       class="whatsapp-btn fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-2xl transition transform hover:scale-110 z-50 animate-bounce-slow">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
